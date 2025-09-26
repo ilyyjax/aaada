@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Pickled</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Objective Overlay -->
+  <div id="overlay">
+    <div id="overlay-content">
+      <h1>🎯 Objective</h1>
+      <p>
+        The longer you hold <strong>spacebar</strong>, the higher the score.<br />
+        Multipliers hit at certain milestones.<br />
+        Simple as that. Have fun!
+      </p>
+      <button id="startBtn">Start Game</button>
+    </div>
+  </div>
+
+  <div class="game-container" id="game-container">
+    <div id="scoreboard">
+      <h1>Pickled 🥒</h1>
+      <p>Score: <span id="score">0</span></p>
+      <p>Highscore: <span id="highscore">0</span></p>
+      <p>Multiplier: <span id="multiplier">1</span></p>
+      <label>Pickle Color: <input type="color" id="pickleColor" value="#9bff00"></label>
+    </div>
+
+    <div id="game-area">
+      <div
